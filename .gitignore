@@ -1,0 +1,12 @@
+# 依赖与本地产物
+out/
+.idea/
+*.iml
+.workbuddy/
+
+# 编译输出
+*.class
+
+# 系统文件
+Thumbs.db
+.DS_Store
